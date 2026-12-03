@@ -19,6 +19,7 @@ theme:
     - content.action.edit
     - content.code.copy
 plugins:
+  - rss
   - glightbox
   - git-revision-date-localized:
       enable_creation_date: true
