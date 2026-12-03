@@ -22,6 +22,7 @@ plugins:
   - glightbox
   - git-revision-date-localized:
       enable_creation_date: true
+  - git-authors
   - llmstxt:
       sections:
         Writeups:
